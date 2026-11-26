@@ -4,9 +4,9 @@ I am an AI4Science PhD researcher at the University of Cambridge, working on sca
 
 This repository contains my academic CV and research statement, together with their LaTeX sources.
 
-**Last updated:** 14 November 2026
+**Last updated:** 26 November 2026
 
-**Latest GitHub upload:** 14 November 2026
+**Latest GitHub upload:** 26 November 2026
 
 | Document | PDF | LaTeX source |
 | --- | --- | --- |
